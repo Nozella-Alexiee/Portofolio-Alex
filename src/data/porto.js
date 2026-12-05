@@ -29,7 +29,7 @@ export const PORTO = {
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v1.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v2.1 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
       tag: 'Editor kode yang bekerja bersama AI.',
       desc: 'Editor kode desktop buatanku sendiri, gratis dan open source. Agen AI seperti Claude Code, Codex, dan Gemini bisa ikut ngoding, tapi setiap perubahan tetap harus aku setujui dulu dan bisa dibatalkan lewat checkpoint. Alat yang biasanya dibuka terpisah sudah ada di dalamnya: klien database, klien API, Docker, notebook, browser, sampai Remote SSH.',
       points: ['Agen AI dengan peninjauan per perubahan, checkpoint, dan undo', 'Database: PostgreSQL, MySQL, SQLite, MongoDB, Redis + diagram ER & Tanya Data', 'Klien HTTP lewat berkas .http, dengan rahasia terenkripsi', 'Notebook Jupyter, tab browser, dan Remote SSH', 'macOS · Windows · Linux'],
