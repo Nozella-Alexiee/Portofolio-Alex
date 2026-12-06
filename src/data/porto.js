@@ -16,7 +16,7 @@ export const PORTO = {
     { t: 'Awal SMK', d: 'Ambil jurusan RPL, tapi jujur belum seberapa niat.' },
     { t: 'Berjalan waktu', d: 'Mulai kenalan & jatuh cinta sama dunia coding / software engineering.' },
     { t: '18 Mei 2026', d: 'Ikut Sekolah Pasar Modal dari PT Bursa Efek Indonesia, Surabaya.' },
-    { t: 'Sekarang', d: 'Kelas XII RPL, fokus mendalami lewat project Sistem Absensi Berbasis Website.' }
+    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v3.0) dan berbagai aplikasi web nyata.' }
   ],
   skills: {
     web: ['HTML & CSS', 'JavaScript', 'PHP & MySQL', 'Laravel'],
@@ -25,15 +25,21 @@ export const PORTO = {
   env: [
     ['Perangkat', 'Macbook Air M1'],
     ['Sistem Operasi', 'Mac OS'],
-    ['Tools', 'VS Code, DBeaver, Git, Terminal'],
+    ['Tools', 'Alexel Studio, VS Code, DBeaver, Git, Terminal'],
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v2.1 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
-      tag: 'Editor kode yang bekerja bersama AI.',
-      desc: 'Editor kode desktop buatanku sendiri, gratis dan open source. Agen AI seperti Claude Code, Codex, dan Gemini bisa ikut ngoding, tapi setiap perubahan tetap harus aku setujui dulu dan bisa dibatalkan lewat checkpoint. Alat yang biasanya dibuka terpisah sudah ada di dalamnya: klien database, klien API, Docker, notebook, browser, sampai Remote SSH.',
-      points: ['Agen AI dengan peninjauan per perubahan, checkpoint, dan undo', 'Database: PostgreSQL, MySQL, SQLite, MongoDB, Redis + diagram ER & Tanya Data', 'Klien HTTP lewat berkas .http, dengan rahasia terenkripsi', 'Notebook Jupyter, tab browser, dan Remote SSH', 'macOS · Windows · Linux'],
-      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'Node.js', 'Vite'],
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v3.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
+      tag: 'Editor kode local-first yang bekerja bersama AI.',
+      desc: 'Editor kode desktop buatanku sendiri, gratis dan open source. Kini di v3.0: dilengkapi pencarian codebase AST + SQLite FTS5 di worker terisolasi, agen AI (Claude Code, Codex, Antigravity, BYOK/Ollama) dengan Orchestrator Test-Gate & peninjauan diff per perubahan, Remote Server v4 (SSH, WSL, Docker), kolaborasi real-time Live Share WebRTC P2P, serta sandbox ekstensi VS Code. Semua alat harian sudah menyatu: klien database 5 engine, klien API, Docker, notebook Jupyter, dan browser bawaan.',
+      points: [
+        'Pencarian AST + SQLite FTS5 terisolasi, Hybrid Embeddings (Ollama / BYOK), Cmd+T & Call Hierarchy',
+        'Multi-agen AI dengan peninjauan diff Side-by-Side, Test-Gate otomatis, checkpoint, dan server MCP bawaan',
+        'Remote Server v4 (SSH / WSL / Docker) & kolaborasi real-time CRDT Live Share lewat WebRTC P2P',
+        'Extension Host VS Code dengan sandboxing kapabilitas Node + Electron Fuses',
+        'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, notebook & 8 desain · macOS · Windows · Linux'
+      ],
+      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'WebRTC', 'Vite'],
       shots: [['proyek/alexel-antartika.webp', 'Tema Antartika'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-kawanan.webp', 'Kawanan agen'], ['proyek/alexel-notebook.webp', 'Notebook']],
       links: [['Website & unduh', 'https://alexel-stdio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
     { id: 'onesig', code: 'ONE', name: 'oneSIG', badge: '11 PERAN', group: 'sig', color: '#e0465f',
