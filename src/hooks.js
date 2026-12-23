@@ -19,17 +19,22 @@ export function useSmoothScroll() {
 export function goTo(id) {
   const el = document.getElementById(id)
   if (!el) return
-  if (window.__lenis) window.__lenis.scrollTo(el, { duration: 1.4, easing: (x) => 1 - Math.pow(1 - x, 4) })
+  if (window.__lenis) window.__lenis.scrollTo(el, { duration: 1.35, easing: (x) => 1 - Math.pow(1 - x, 4) })
   else el.scrollIntoView({ behavior: 'smooth' })
 }
 
-/* Bagian mana yang sedang di tengah layar. */
+/* Bagian mana yang sedang di tengah layar; bersih saat kembali ke paling atas (Hero). */
 export function useActive(ids) {
   const [active, setActive] = useState(null)
   useEffect(() => {
-    const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && setActive(e.target.id)), { rootMargin: '-45% 0px -50% 0px' })
+    const io = new IntersectionObserver(
+      (es) => es.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      { rootMargin: '-45% 0px -50% 0px' }
+    )
     ids.forEach((id) => { const el = document.getElementById(id); el && io.observe(el) })
-    return () => io.disconnect()
+    const onScroll = () => { if (window.scrollY < 180) setActive(null) }
+    addEventListener('scroll', onScroll, { passive: true })
+    return () => { io.disconnect(); removeEventListener('scroll', onScroll) }
   }, [ids.join()])
   return active
 }
@@ -39,7 +44,9 @@ export function useClock() {
   const [t, setT] = useState('')
   useEffect(() => {
     const f = () => setT(new Date().toLocaleTimeString('en-GB', { timeZone: 'Asia/Jakarta', hour12: false }))
-    f(); const id = setInterval(f, 1000); return () => clearInterval(id)
+    f()
+    const id = setInterval(f, 1000)
+    return () => clearInterval(id)
   }, [])
   return t
 }

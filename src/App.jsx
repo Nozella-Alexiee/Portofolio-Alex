@@ -13,14 +13,26 @@ import Simulation from './components/Simulation'
 import Services from './components/Services'
 import Hobbies from './components/Hobbies'
 import Contact from './components/Contact'
+import ProjectOverlay from './components/ProjectOverlay'
 
-const skipPre = () => /[?&](nopre|noanim)/.test(location.search) || reducedMotion() || (() => { try { return sessionStorage.getItem('pre') === '1' } catch { return false } })()
+const skipPre = () =>
+  /[?&](nopre|noanim)/.test(location.search) ||
+  reducedMotion() ||
+  (() => {
+    try { return sessionStorage.getItem('pre') === '1' } catch { return false }
+  })()
 
 export default function App() {
   useSmoothScroll()
   const { P } = useLang()
   const [loading, setLoading] = useState(() => !skipPre())
-  const done = useCallback(() => { try { sessionStorage.setItem('pre', '1') } catch {} setLoading(false) }, [])
+  const [openProjectId, setOpenProjectId] = useState(null)
+
+  const done = useCallback(() => {
+    try { sessionStorage.setItem('pre', '1') } catch {}
+    setLoading(false)
+  }, [])
+
   return (
     <>
       <Cursor />
@@ -29,13 +41,24 @@ export default function App() {
       <main>
         <Hero ready={!loading} />
         <About />
-        <Work />
-        <Skills />
+        <Work onOpenProject={setOpenProjectId} />
+        <Skills onOpenProject={setOpenProjectId} />
         <Simulation />
         <Services />
         <Hobbies />
         <Contact />
       </main>
+      <AnimatePresence>
+        {openProjectId && (
+          <ProjectOverlay
+            key="ov"
+            list={P.projects}
+            projectId={openProjectId}
+            onSelectId={setOpenProjectId}
+            onClose={() => setOpenProjectId(null)}
+          />
+        )}
+      </AnimatePresence>
     </>
   )
 }

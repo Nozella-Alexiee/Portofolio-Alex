@@ -16,32 +16,32 @@ export const PORTO = {
     { t: 'Awal SMK', d: 'Ambil jurusan RPL, tapi jujur belum seberapa niat.' },
     { t: 'Berjalan waktu', d: 'Mulai kenalan & jatuh cinta sama dunia coding / software engineering.' },
     { t: '18 Mei 2026', d: 'Ikut Sekolah Pasar Modal dari PT Bursa Efek Indonesia, Surabaya.' },
-    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v3.0) dan berbagai aplikasi web nyata.' }
+    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v5.5.1) dan berbagai aplikasi web nyata.' }
   ],
   skills: {
     web: ['HTML & CSS', 'JavaScript', 'PHP & MySQL', 'Laravel'],
     fin: ['Dasar Pasar Modal', 'Analisis Keuangan Dasar', 'Investasi & Saham', 'Pencatatan Keuangan']
   },
   env: [
-    ['Perangkat', 'Macbook Air M1'],
-    ['Sistem Operasi', 'Mac OS'],
+    ['Perangkat', 'MacBook Air M1'],
+    ['Sistem Operasi', 'macOS'],
     ['Tools', 'Alexel Studio, VS Code, DBeaver, Git, Terminal'],
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v3.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
-      tag: 'Editor kode local-first yang bekerja bersama AI.',
-      desc: 'Editor kode desktop buatanku sendiri, gratis dan open source. Kini di v3.0: dilengkapi pencarian codebase AST + SQLite FTS5 di worker terisolasi, agen AI (Claude Code, Codex, Antigravity, BYOK/Ollama) dengan Orchestrator Test-Gate & peninjauan diff per perubahan, Remote Server v4 (SSH, WSL, Docker), kolaborasi real-time Live Share WebRTC P2P, serta sandbox ekstensi VS Code. Semua alat harian sudah menyatu: klien database 5 engine, klien API, Docker, notebook Jupyter, dan browser bawaan.',
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.5.1 · OPEN SOURCE', group: 'open', color: '#38a8ff',
+      tag: 'Editor kode & IDE desktop local-first, cepat, dan terbuka.',
+      desc: 'Editor kode desktop buatanku sendiri, gratis dan open source (MIT). Kini di v5.5.1: zero-lag CodeMirror 6, terminal PTY native, LSP & DAP debugger multi-bahasa, Git diff review, 5-engine database client, klien API .http, Docker, Remote Server v4 (SSH/WSL/Devcontainer), CRDT Live Share, Open VSX + Live MCP ecosystem hub, 8 desain adaptif WCAG AA, serta agen AI CLI opsional.',
       points: [
-        'Pencarian AST + SQLite FTS5 terisolasi, Hybrid Embeddings (Ollama / BYOK), Cmd+T & Call Hierarchy',
-        'Multi-agen AI dengan peninjauan diff Side-by-Side, Test-Gate otomatis, checkpoint, dan server MCP bawaan',
-        'Remote Server v4 (SSH / WSL / Docker) & kolaborasi real-time CRDT Live Share lewat WebRTC P2P',
-        'Extension Host VS Code dengan sandboxing kapabilitas Node + Electron Fuses',
-        'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, notebook & 8 desain · macOS · Windows · Linux'
+        'Zero-lag CodeMirror 6 + pencarian AST & SQLite FTS5 terisolasi + 8 desain adaptif WCAG AA',
+        'Terminal PTY native, Language Server Protocol (LSP) & multi-language DAP Debugger',
+        'Connected Open Ecosystem v5.5.1: Open VSX/.vsix sandboxed + Live MCP Registry + Skills Hub',
+        'Built-in dev tools: 5-engine DB client, klien .http, Docker, notebook Jupyter, Remote Server v4 & CRDT Live Share',
+        'Agen AI CLI opsional (Claude Code, Codex, Gemini, Antigravity, Ollama, BYOK) · nol telemetri · macOS · Windows · Linux'
       ],
       stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'WebRTC', 'Vite'],
       shots: [['proyek/alexel-antartika.webp', 'Tema Antartika'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-kawanan.webp', 'Kawanan agen'], ['proyek/alexel-notebook.webp', 'Notebook']],
-      links: [['Website & unduh', 'https://alexel-stdio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
+      links: [['Website & unduh', 'https://alexel-studio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
     { id: 'onesig', code: 'ONE', name: 'oneSIG', badge: '11 PERAN', group: 'sig', color: '#e0465f',
       tag: 'Buku induk sekolah — pusat Ekosistem SIG.',
       desc: 'Aplikasi utama SMK SIG. Jadwal, absensi, nilai rapor, pengumuman, kalender, sampai dompet digital dan koperasi dengan kasir scan QR. Akun dibuat sekali di sini, lalu dipakai juga di SIGChat dan SIGlearning. Tiap peran (siswa, guru, wali kelas, kasir, BK, kepala sekolah, dan lainnya) cuma melihat yang memang tugasnya, dan perubahan penting masuk log audit.',
@@ -63,24 +63,24 @@ export const PORTO = {
       stack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL'],
       shots: [['proyek/siglearning-beranda.webp', 'Beranda'], ['proyek/siglearning-kuis.webp', 'Kuis'], ['proyek/siglearning-progres.webp', 'Progres'], ['proyek/siglearning-guru.webp', 'Tampilan guru']],
       links: [] },
-    { id: 'orvella', code: 'ORVL', name: 'Orvella', badge: 'OPEN SOURCE', group: 'open', color: '#8f7bff',
+    { id: 'orvella', code: 'ORVL', name: 'Orvella', badge: 'OPEN SOURCE', group: 'open', color: '#38bdf8',
       tag: 'Learn. Build. Collaborate.',
       desc: 'Platform belajar ngoding yang terbuka buat siapa aja. Tiap bab punya empat fase, dan kode yang ditulis benar-benar dijalankan di sandbox. Belajarnya di Orvella OS, desktop di dalam browser lengkap dengan dock, jendela, Sandbox, Galeri proyek, dan Orvi si asisten AI. Bisa ngoding bareng teman secara realtime, dan mentor menyusun materinya sendiri lewat Studio Materi.',
       points: ['Pahami → Perkuat → Kuis → Uji', '12 bahasa: Python · JavaScript · C · C++ · Rust · Java · Kotlin · Go · PHP · SQL · HTML · CSS', 'Kodenya jalan beneran, bukan cuma dicocokkan'],
       stack: ['React 19', 'TypeScript', 'FastAPI', 'PostgreSQL', 'CodeMirror 6', 'Docker'],
       shots: [['proyek/orvella-beranda.webp', 'Orvella OS'], ['proyek/orvella-sandbox.webp', 'Sandbox'], ['proyek/orvella-pahami.webp', 'Bab: Pahami']],
       links: [['@orvella.labs', 'https://instagram.com/orvella.labs']] },
-    { id: 'epilketos', code: 'PLKT', name: 'E-Pilketos', badge: 'v2.0', group: 'sekolah', color: '#ffb020',
+    { id: 'epilketos', code: 'PLKT', name: 'E-Pilketos', badge: 'v2.0 · QUICK COUNT', group: 'sekolah', color: '#ffb020',
       tag: 'Pemilihan ketua OSIS digital.',
       desc: 'Pemilihan ketua OSIS digital di SMK Semen Gresik. Pemilih diverifikasi lewat pengenalan wajah langsung di browser, suara disimpan tanpa jejak siapa yang memilih, dan hasil quick count langsung jadi berita acara siap cetak. Jalan sebagai PWA mode kiosk di tablet.',
-      points: [],
+      points: ['Verifikasi wajah langsung di browser (face-api.js) · PWA mode kiosk'],
       stack: ['PHP 8.1', 'MariaDB', 'face-api.js', 'PWA'],
-      shots: [['proyek/epilketos-bilik.webp', 'Bilik suara'], ['proyek/epilketos-surat-suara.webp', 'Surat suara'], ['proyek/epilketos-hasil.webp', 'Quick count']],
+      shots: [['proyek/epilketos-hasil.webp', 'Quick count'], ['proyek/epilketos-surat-suara.webp', 'Surat suara'], ['proyek/epilketos-bilik.webp', 'Bilik suara']],
       links: [['GitHub', 'https://github.com/Nozella-Alexiee/e-pilketos']] },
     { id: 'absensi', code: 'ABSN', name: 'Sistem Absensi', badge: 'DIPAKAI', group: 'sekolah', color: '#ff7a59',
       tag: 'Absensi web yang beneran dipakai.',
       desc: 'Sistem absensi berbasis web, dipakai buat pencatatan kehadiran harian lengkap sama rekap laporan buat staff. Sekarang dipakai sama PT Cipta Nirmala (RS SEMEN GRESIK) lho!',
-      points: [],
+      points: ['Digunakan aktif oleh PT Cipta Nirmala (RS Semen Gresik)'],
       stack: ['PHP', 'MySQL', 'XAMPP', 'Bootstrap'],
       shots: [['tampilan-1.jpg', 'Dashboard'], ['tampilan-2.jpg', 'Halaman masuk'], ['tampilan-3.png', 'Izin & sakit']],
       links: [['GitHub', 'https://github.com/Nozella-Alexiee/Absensi']] }
@@ -110,11 +110,11 @@ export const PORTO = {
 export function hitungMajemuk(modal, setoran, bungaPersen, tahun) {
   const r = bungaPersen / 100 / 12
   let saldo = modal, disetor = modal
-  const rows = [{ y: 0, saldo: modal, disetor: modal }]
+  const rows = [{ y: 0, saldo: modal, disetor: modal, bunga: 0 }]
   for (let m = 1; m <= tahun * 12; m++) {
     saldo = saldo * (1 + r) + setoran
     disetor += setoran
-    if (m % 12 === 0) rows.push({ y: m / 12, saldo, disetor })
+    if (m % 12 === 0) rows.push({ y: m / 12, saldo, disetor, bunga: saldo - disetor })
   }
   return { rows, akhir: saldo, disetor, bunga: saldo - disetor }
 }
@@ -125,7 +125,7 @@ export function titikGrafik(modal, setoran, bungaPersen, tahun, n = 48) {
   for (let i = 0; i <= n; i++) {
     const m = Math.round((total * i) / n)
     const saldo = r === 0 ? modal + setoran * m : modal * Math.pow(1 + r, m) + setoran * ((Math.pow(1 + r, m) - 1) / r)
-    out.push({ saldo, disetor: modal + setoran * m })
+    out.push({ y: (m / 12), saldo, disetor: modal + setoran * m })
   }
   return out
 }
