@@ -17,9 +17,9 @@ export default function Hobbies() {
           <p className="hbNote">{H.playlist.note}</p>
           <p className="hbArt">{H.playlist.artists.join(', ')}</p>
           <p className="hbInfo">{H.playlist.info}</p>
-          <div className="hbBtns"><a className="btn sky sm" href={H.playlist.url} target="_blank" rel="noopener">{t('hobi.playlist')} <span className="arrow">↗</span></a></div>
+          <div className="hbBtns"><a className="btn sky sm" href={H.playlist.url} target="_blank" rel="noopener noreferrer">{t('hobi.playlist')} <span className="arrow">↗</span></a></div>
           <p className="hbFav"><b>{t('hobi.fav')}:</b> {t('hobi.favV')}</p>
-          <div className="hbBtns"><a className="btn soft sm" href={H.band.spotify} target="_blank" rel="noopener">Spotify <span className="arrow">↗</span></a><a className="btn soft sm" href={H.band.apple} target="_blank" rel="noopener">Apple Music <span className="arrow">↗</span></a></div>
+          <div className="hbBtns"><a className="btn soft sm" href={H.band.spotify} target="_blank" rel="noopener noreferrer">Spotify <span className="arrow">↗</span></a><a className="btn soft sm" href={H.band.apple} target="_blank" rel="noopener noreferrer">Apple Music <span className="arrow">↗</span></a></div>
         </Fade>
         <Fade className="hbText" delay={0.1}>
           <h3 className="h">{t('hobi.stars')}</h3><p>{H.bintang}</p>

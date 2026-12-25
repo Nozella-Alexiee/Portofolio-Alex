@@ -8,16 +8,16 @@ const OUT = [0.16, 1, 0.3, 1]
 export function Rise({ children, as: Tag = 'div', className = '', delay = 0 }) {
   return (
     <Tag className={className}>
-      <span className="mask">
-        <motion.span className="rise" initial={{ y: '108%' }} whileInView={{ y: 0 }} viewport={{ once: true, margin: '0px 0px -8% 0px' }} transition={{ duration: 1, ease: EASE, delay }}>{children}</motion.span>
-      </span>
+      <motion.span className="mask" initial="hidden" whileInView="show" viewport={{ once: true, amount: 'some' }}>
+        <motion.span className="rise" variants={{ hidden: { y: '108%' }, show: { y: 0 } }} transition={{ duration: 1, ease: EASE, delay }}>{children}</motion.span>
+      </motion.span>
     </Tag>
   )
 }
 
 export function Fade({ children, className = '', delay = 0, y = 28, as = 'div', ...rest }) {
   const Tag = motion[as]
-  return <Tag className={className} initial={{ opacity: 0, y }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -8% 0px' }} transition={{ duration: 0.9, ease: OUT, delay }} {...rest}>{children}</Tag>
+  return <Tag className={className} initial={{ opacity: 0, y }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 'some' }} transition={{ duration: 0.9, ease: OUT, delay }} {...rest}>{children}</Tag>
 }
 
 function Word({ children, p, range }) {

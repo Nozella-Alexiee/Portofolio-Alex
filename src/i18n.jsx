@@ -6,7 +6,7 @@ import { EN } from './data/en'
 const STR = {
   id: {
     'nav.about': 'Tentang', 'nav.work': 'Karya', 'nav.skills': 'Keahlian', 'nav.sim': 'Simulasi', 'nav.services': 'Layanan', 'nav.contact': 'Kontak',
-    'nav.cv': 'Unduh CV', 'nav.menu': 'Menu', 'nav.close': 'Tutup', 'nav.theme': 'Ganti tema terang atau gelap', 'nav.lang': 'Ganti bahasa',
+    'nav.menu': 'Menu', 'nav.close': 'Tutup', 'nav.theme': 'Ganti tema terang atau gelap', 'nav.lang': 'Ganti bahasa',
     'hero.role': 'Web Developer', 'hero.role2': 'Pelajar pasar modal',
     'hero.statement': 'Siswa RPL yang belajar bikin web sekaligus baca laporan keuangan.',
     'hero.where': 'Berbasis di', 'hero.whereV': 'Gresik, Jawa Timur', 'hero.now': 'Sekarang', 'hero.nowV': 'Kelas XII RPL · SMK SIG', 'hero.time': 'Waktu setempat', 'hero.scroll': 'Gulir', 'hero.cta1': 'Lihat karya', 'hero.cta2': 'Ngobrol yuk',
@@ -29,7 +29,7 @@ const STR = {
   },
   en: {
     'nav.about': 'About', 'nav.work': 'Work', 'nav.skills': 'Skills', 'nav.sim': 'Simulation', 'nav.services': 'Services', 'nav.contact': 'Contact',
-    'nav.cv': 'Download CV', 'nav.menu': 'Menu', 'nav.close': 'Close', 'nav.theme': 'Switch between light and dark theme', 'nav.lang': 'Switch language',
+    'nav.menu': 'Menu', 'nav.close': 'Close', 'nav.theme': 'Switch between light and dark theme', 'nav.lang': 'Switch language',
     'hero.role': 'Web Developer', 'hero.role2': 'Capital market student',
     'hero.statement': 'A vocational student learning web development while reading financial reports.',
     'hero.where': 'Based in', 'hero.whereV': 'Gresik, East Java', 'hero.now': 'Now', 'hero.nowV': 'Grade 12 RPL · SMK SIG', 'hero.time': 'Local time', 'hero.scroll': 'Scroll', 'hero.cta1': 'See my work', 'hero.cta2': 'Say hi',
@@ -45,7 +45,7 @@ const STR = {
     'svc.1': 'Web apps', 'svc.1d': 'Full web apps, from the interface to the backend and database.',
     'svc.2': 'Information systems', 'svc.2d': 'Attendance, digital voting, cashier, and record keeping. The attendance system I built is in real use.',
     'svc.3': 'Server deployment', 'svc.3d': 'Help putting an app on a server or hosting, plus a usage guide.',
-    'hobi.h': 'Hobbies', 'hobi.music': 'On repeat while studying', 'hobi.fav': 'Favourite band', 'hobi.favV': 'Westlife, favourite song If I Let You Go.', 'hobi.playlist': 'Apple Music playlist', 'hobi.stars': 'Stargazing', 'hobi.sing': 'Singing', 'hobi.photo': 'Taking random photos',
+    'hobi.h': 'Hobbies', 'hobi.music': 'On repeat while studying', 'hobi.fav': 'Favorite band', 'hobi.favV': 'Westlife, favorite song If I Let You Go.', 'hobi.playlist': 'Apple Music playlist', 'hobi.stars': 'Stargazing', 'hobi.sing': 'Singing', 'hobi.photo': 'Taking random photos',
     'contact.h': 'Contact', 'contact.big': "Let's connect.", 'contact.mail': 'Send email', 'contact.copy': 'Copy', 'contact.copied': 'Copied',
     'foot.copy': '© 2026 Ahmad Zulfikri Alexander Disyin — 12th grade RPL', 'foot.top': 'Back to top',
     'cur.drag': 'Drag', 'cur.view': 'View', 'alt.photo': 'Photo of Alex',

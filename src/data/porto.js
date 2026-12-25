@@ -16,32 +16,32 @@ export const PORTO = {
     { t: 'Awal SMK', d: 'Ambil jurusan RPL, tapi jujur belum seberapa niat.' },
     { t: 'Berjalan waktu', d: 'Mulai kenalan & jatuh cinta sama dunia coding / software engineering.' },
     { t: '18 Mei 2026', d: 'Ikut Sekolah Pasar Modal dari PT Bursa Efek Indonesia, Surabaya.' },
-    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v3.0) dan berbagai aplikasi web nyata.' }
+    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v5.5.1) dan berbagai aplikasi web nyata.' }
   ],
   skills: {
     web: ['HTML & CSS', 'JavaScript', 'PHP & MySQL', 'Laravel'],
     fin: ['Dasar Pasar Modal', 'Analisis Keuangan Dasar', 'Investasi & Saham', 'Pencatatan Keuangan']
   },
   env: [
-    ['Perangkat', 'Macbook Air M1'],
-    ['Sistem Operasi', 'Mac OS'],
+    ['Perangkat', 'MacBook Air M1'],
+    ['Sistem Operasi', 'macOS'],
     ['Tools', 'Alexel Studio, VS Code, DBeaver, Git, Terminal'],
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v3.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
-      tag: 'Editor kode local-first yang bekerja bersama AI.',
-      desc: 'Editor kode desktop buatanku sendiri, gratis dan open source. Kini di v3.0: dilengkapi pencarian codebase AST + SQLite FTS5 di worker terisolasi, agen AI (Claude Code, Codex, Antigravity, BYOK/Ollama) dengan Orchestrator Test-Gate & peninjauan diff per perubahan, Remote Server v4 (SSH, WSL, Docker), kolaborasi real-time Live Share WebRTC P2P, serta sandbox ekstensi VS Code. Semua alat harian sudah menyatu: klien database 5 engine, klien API, Docker, notebook Jupyter, dan browser bawaan.',
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.5.1 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
+      tag: 'Editor kode local-first & open source dengan ekosistem terbuka.',
+      desc: 'Editor kode desktop buatanku sendiri, gratis, open source, dan zero telemetry. Kini di v5.5.1 dengan ekosistem terbuka terhubung: multi-registry Open VSX & installer .vsix langsung (verifikasi SHA-256), Live MCP Registry + Remote MCP Streamable HTTP & OAuth 2.1, Unified 4-in-1 Ecosystem Hub (ekstensi, MCP, agentskills.io Skills, dan plugin agent), serta paritas Extension Host VS Code + protokol alexel:// dalam sandbox Node dengan allowlist domain. Tetap menyatukan CodeMirror 6, terminal PTY native, LSP & DAP multi-bahasa, klien database 5 engine, klien API .http, Docker & editor .env, notebook Jupyter, browser bawaan, Remote Server v4 (SSH/WSL/Devcontainer), Live Share WebRTC P2P, dan agen AI opsional (Claude Code, Codex, Gemini, Antigravity, Ollama, BYOK, ACP).',
       points: [
-        'Pencarian AST + SQLite FTS5 terisolasi, Hybrid Embeddings (Ollama / BYOK), Cmd+T & Call Hierarchy',
-        'Multi-agen AI dengan peninjauan diff Side-by-Side, Test-Gate otomatis, checkpoint, dan server MCP bawaan',
-        'Remote Server v4 (SSH / WSL / Docker) & kolaborasi real-time CRDT Live Share lewat WebRTC P2P',
-        'Extension Host VS Code dengan sandboxing kapabilitas Node + Electron Fuses',
-        'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, notebook & 8 desain · macOS · Windows · Linux'
+        'Multi-registry Open VSX & installer .vsix lokal/HTTPS dengan verifikasi SHA-256 serta resolusi dependensi/pack otomatis',
+        'Live MCP Registry, Streamable HTTP & OAuth 2.1 + Unified 4-in-1 Ecosystem Hub (Extensions, MCP, Skills & Agent Plugins)',
+        'Paritas Extension Host VS Code & protokol alexel:// dalam sandbox kapabilitas Node dengan allowlist domain per ekstensi',
+        'Editor CodeMirror 6, terminal PTY native, LSP & DAP multi-bahasa, Git diff side-by-side & agen AI opsional (zero telemetry)',
+        'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, .env editor, notebook, Remote v4 & 8 desain · macOS · Windows · Linux'
       ],
-      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'WebRTC', 'Vite'],
+      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'MCP', 'WebRTC', 'Vite'],
       shots: [['proyek/alexel-antartika.webp', 'Tema Antartika'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-kawanan.webp', 'Kawanan agen'], ['proyek/alexel-notebook.webp', 'Notebook']],
-      links: [['Website & unduh', 'https://alexel-stdio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
+      links: [['Website & unduh', 'https://alexel-studio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
     { id: 'onesig', code: 'ONE', name: 'oneSIG', badge: '11 PERAN', group: 'sig', color: '#e0465f',
       tag: 'Buku induk sekolah — pusat Ekosistem SIG.',
       desc: 'Aplikasi utama SMK SIG. Jadwal, absensi, nilai rapor, pengumuman, kalender, sampai dompet digital dan koperasi dengan kasir scan QR. Akun dibuat sekali di sini, lalu dipakai juga di SIGChat dan SIGlearning. Tiap peran (siswa, guru, wali kelas, kasir, BK, kepala sekolah, dan lainnya) cuma melihat yang memang tugasnya, dan perubahan penting masuk log audit.',
@@ -83,7 +83,7 @@ export const PORTO = {
       points: [],
       stack: ['PHP', 'MySQL', 'XAMPP', 'Bootstrap'],
       shots: [['tampilan-1.jpg', 'Dashboard'], ['tampilan-2.jpg', 'Halaman masuk'], ['tampilan-3.png', 'Izin & sakit']],
-      links: [['GitHub', 'https://github.com/Nozella-Alexiee/Absensi']] }
+      links: [] }
   ],
   certs: [
     { org: 'PT Bursa Efek Indonesia (IDX)', title: 'Sekolah Pasar Modal', kind: 'Finance', date: '18 Mei 2026 · Surabaya', status: 'LULUS', img: 'sertifikat-pasar-modal.jpg' },

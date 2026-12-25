@@ -5,7 +5,6 @@ import { goTo, useActive } from '../hooks'
 import { toggleTheme } from '../theme'
 
 const LINKS = [['about', 'nav.about'], ['work', 'nav.work'], ['skills', 'nav.skills'], ['sim', 'nav.sim'], ['services', 'nav.services'], ['contact', 'nav.contact']]
-const dl = (lang) => `cv/CV-Alexander-${lang === 'en' ? 'EN' : 'ID'}.pdf`
 
 export default function Header() {
   const { t, lang, setLang } = useLang()
@@ -22,7 +21,7 @@ export default function Header() {
           <nav className="nav" aria-label="Menu">
             {LINKS.map(([id, k]) => (
               <a key={id} href={'#' + id} className={active === id ? 'on' : ''} onClick={(e) => { e.preventDefault(); go(id) }}>
-                {active === id && <motion.span layoutId="pillbg" className="pillbg" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}
+                <span className="pillbg" aria-hidden="true" />
                 <span>{t(k)}</span>
               </a>
             ))}
@@ -36,7 +35,6 @@ export default function Header() {
             <svg className="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
             <svg className="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
           </button>
-          <a className="btn sky sm cv" href={dl(lang)} download>{t('nav.cv')}</a>
           <button className="rd burger" aria-label={t('nav.menu')} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">{open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M5 9h14M5 15h14" />}</svg>
           </button>
@@ -52,7 +50,6 @@ export default function Header() {
                 </a>
               ))}
             </div>
-            <a className="btn sky" style={{ width: 'max-content' }} href={dl(lang)} download>{t('nav.cv')}</a>
           </motion.div>
         )}
       </AnimatePresence>

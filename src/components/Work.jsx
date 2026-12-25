@@ -19,7 +19,7 @@ export default function Work() {
         <AnimatePresence mode="popLayout" initial={false}>
           {list.map((p, i) => (
             <motion.article key={p.id} layout className={'card' + (i === 0 && list.length > 1 ? ' wide' : '')}
-              initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -10% 0px' }} exit={{ opacity: 0, scale: 0.94 }}
+              initial={{ opacity: 0, y: 50 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 'some' }} exit={{ opacity: 0, scale: 0.94 }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: i === 0 ? 0 : (i % 2) * 0.08 }}>
               <button className="cardBtn" onClick={() => setOpen(i)} data-cursor={t('cur.view')}>
                 <span className="cimg"><img src={'/images/' + p.shots[0][0]} alt="" loading="lazy" /></span>

@@ -27,6 +27,8 @@ export default function Simulation() {
     </label>
   )
   const yrs = (n) => `${n} ${n === 1 ? t('sim.year') : t('sim.years')}`
+  const finalLen = rp(R.akhir).length
+  const simSize = finalLen > 15 ? ' xlong' : finalLen > 12 ? ' long' : ''
   return (
     <section id="sim" className="sec wrap">
       <div className="secHead"><Rise as="h2" className="h">{t('sim.h')}</Rise></div>
@@ -41,13 +43,13 @@ export default function Simulation() {
         </div>
         <div className="simOut">
           <p className="simLab">{t('sim.final')}</p>
-          <motion.p className="simBig h">{txt}</motion.p>
+          <motion.p className={'simBig h' + simSize}>{txt}</motion.p>
           <div className="simTwo"><span><i className="d1" />{t('sim.dep')}<b>{rp(R.disetor)}</b></span><span><i className="d2" />{t('sim.int')}<b>{rp(R.bunga)}</b></span></div>
           <svg className="chart" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={t('sim.final')}>
             <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="var(--sky2)" stopOpacity=".55" /><stop offset="1" stopColor="var(--sky2)" stopOpacity="0" /></linearGradient></defs>
-            <motion.path d={area} fill="url(#ga)" animate={{ d: area }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} />
-            <motion.path d={dep} fill="none" stroke="var(--mut)" strokeWidth="3" strokeDasharray="2 9" strokeLinecap="round" animate={{ d: dep }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} />
-            <motion.path d={line} fill="none" stroke="var(--sky2)" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" animate={{ d: line }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} />
+            <motion.path d={area} fill="url(#ga)" initial={{ d: area }} animate={{ d: area }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} />
+            <motion.path d={dep} fill="none" stroke="var(--mut)" strokeWidth="3" strokeDasharray="2 9" strokeLinecap="round" vectorEffect="non-scaling-stroke" initial={{ d: dep }} animate={{ d: dep }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} />
+            <motion.path d={line} fill="none" stroke="var(--sky2)" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" initial={{ d: line }} animate={{ d: line }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }} />
           </svg>
         </div>
       </Fade>

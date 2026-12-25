@@ -25,7 +25,7 @@ export default function Hero({ ready }) {
       <div className="stage">
       <motion.div className="arch" style={{ y: archY }} initial={{ scaleY: 0 }} animate={ready ? { scaleY: 1 } : {}} transition={{ duration: 1.2, ease, delay: 0.1 }} />
       <motion.div className="photo" style={{ y: photoY }} initial={{ opacity: 0, scale: 1.06 }} animate={ready ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 1.3, ease: [0.16, 1, 0.3, 1], delay: 0.55 }}>
-        <img src="/images/alex-cutout.webp" alt={t('alt.photo')} width="1100" height="1057" fetchpriority="high" />
+        <img src="/images/alex-cutout.webp" alt={t('alt.photo')} width="1100" height="1057" fetchPriority="high" />
       </motion.div>
       <motion.button className="badge" onClick={() => goTo('about')} aria-label={t('hero.scroll')} initial={{ opacity: 0, scale: 0.6, rotate: -40 }} animate={ready ? { opacity: 1, scale: 1, rotate: 0 } : {}} transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 1.1 }} data-cursor="">
         <svg viewBox="0 0 200 200" className="spin" aria-hidden="true">
