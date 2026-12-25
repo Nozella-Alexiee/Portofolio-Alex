@@ -16,7 +16,7 @@ export const PORTO = {
     { t: 'Awal SMK', d: 'Ambil jurusan RPL, tapi jujur belum seberapa niat.' },
     { t: 'Berjalan waktu', d: 'Mulai kenalan & jatuh cinta sama dunia coding / software engineering.' },
     { t: '18 Mei 2026', d: 'Ikut Sekolah Pasar Modal dari PT Bursa Efek Indonesia, Surabaya.' },
-    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v5.5.1) dan berbagai aplikasi web nyata.' }
+    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v5.5.2) dan berbagai aplikasi web nyata.' }
   ],
   skills: {
     web: ['HTML & CSS', 'JavaScript', 'PHP & MySQL', 'Laravel'],
@@ -29,9 +29,9 @@ export const PORTO = {
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.5.1 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.5.2 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
       tag: 'Editor kode local-first & open source dengan ekosistem terbuka.',
-      desc: 'Editor kode desktop buatanku sendiri, gratis, open source, dan zero telemetry. Kini di v5.5.1 dengan ekosistem terbuka terhubung: multi-registry Open VSX & installer .vsix langsung (verifikasi SHA-256), Live MCP Registry + Remote MCP Streamable HTTP & OAuth 2.1, Unified 4-in-1 Ecosystem Hub (ekstensi, MCP, agentskills.io Skills, dan plugin agent), serta paritas Extension Host VS Code + protokol alexel:// dalam sandbox Node dengan allowlist domain. Tetap menyatukan CodeMirror 6, terminal PTY native, LSP & DAP multi-bahasa, klien database 5 engine, klien API .http, Docker & editor .env, notebook Jupyter, browser bawaan, Remote Server v4 (SSH/WSL/Devcontainer), Live Share WebRTC P2P, dan agen AI opsional (Claude Code, Codex, Gemini, Antigravity, Ollama, BYOK, ACP).',
+      desc: 'Editor kode desktop buatanku sendiri, gratis, open source, dan zero telemetry. Kini di v5.5.2 dengan ekosistem terbuka terhubung: multi-registry Open VSX & installer .vsix langsung (verifikasi SHA-256), Live MCP Registry + Remote MCP Streamable HTTP & OAuth 2.1, Unified 4-in-1 Ecosystem Hub (ekstensi, MCP, agentskills.io Skills, dan plugin agent), serta paritas Extension Host VS Code + protokol alexel:// dalam sandbox Node dengan allowlist domain. Tetap menyatukan CodeMirror 6, terminal PTY native, LSP & DAP multi-bahasa, klien database 5 engine, klien API .http, Docker & editor .env, notebook Jupyter, browser bawaan, Remote Server v4 (SSH/WSL/Devcontainer), Live Share WebRTC P2P, dan agen AI opsional (Claude Code, Codex, Gemini, Antigravity, Ollama, BYOK, ACP).',
       points: [
         'Multi-registry Open VSX & installer .vsix lokal/HTTPS dengan verifikasi SHA-256 serta resolusi dependensi/pack otomatis',
         'Live MCP Registry, Streamable HTTP & OAuth 2.1 + Unified 4-in-1 Ecosystem Hub (Extensions, MCP, Skills & Agent Plugins)',
