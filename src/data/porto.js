@@ -8,7 +8,7 @@ export const PORTO = {
   photo: 'profil.jpg',
   about: [
     'Halo, aku Alex — sekarang kelas XII RPL di SMK SIG. Ketertarikanku ke dunia finance sebenarnya udah mulai sejak SMP, pengen paham cara mengelola keuangan sendiri biar ke depannya nggak asal-asalan urus uang.',
-    'Pas awal masuk SMK ambil jurusan RPL, jujur aja ngga seberapa niat. Tapi semakin berjalannya waktu, aku mulai kenalan lebih jauh sama dunia coding dan software engineering — dan ternyata malah keterusan sampai sekarang.',
+    'Pas awal masuk SMK ambil jurusan RPL, jujur aja ngga seberapa niat. Tapi semakin berjalannya waktu, aku mulai kenalan lebih jauh sama dunia coding dan software engineering — sampai akhirnya bikin Alexel Studio (IDE desktop open source) dan sekarang dipercaya jadi Co-Founder Katydex (IDE native Android dengan Alpine Linux bawaan).',
     'Dua minat ini kelihatannya beda arah, tapi buatku nyambung: keduanya soal membaca pola dan menyusun sesuatu yang rapi dari data.'
   ],
   journey: [
@@ -16,7 +16,7 @@ export const PORTO = {
     { t: 'Awal SMK', d: 'Ambil jurusan RPL, tapi jujur belum seberapa niat.' },
     { t: 'Berjalan waktu', d: 'Mulai kenalan & jatuh cinta sama dunia coding / software engineering.' },
     { t: '18 Mei 2026', d: 'Ikut Sekolah Pasar Modal dari PT Bursa Efek Indonesia, Surabaya.' },
-    { t: 'Sekarang', d: 'Kelas XII RPL — terus mengembangkan Alexel Studio (kini v5.5.2) dan berbagai aplikasi web nyata.' }
+    { t: 'Sekarang', d: 'Kelas XII RPL — mengembangkan Alexel Studio (kini v5.6.0), menjadi Co-Founder Katydex, dan membangun berbagai aplikasi web nyata.' }
   ],
   skills: {
     web: ['HTML & CSS', 'JavaScript', 'PHP & MySQL', 'Laravel'],
@@ -29,19 +29,31 @@ export const PORTO = {
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.5.2 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
-      tag: 'Editor kode local-first & open source dengan ekosistem terbuka.',
-      desc: 'Editor kode desktop buatanku sendiri, gratis, open source, dan zero telemetry. Kini di v5.5.2 dengan ekosistem terbuka terhubung: multi-registry Open VSX & installer .vsix langsung (verifikasi SHA-256), Live MCP Registry + Remote MCP Streamable HTTP & OAuth 2.1, Unified 4-in-1 Ecosystem Hub (ekstensi, MCP, agentskills.io Skills, dan plugin agent), serta paritas Extension Host VS Code + protokol alexel:// dalam sandbox Node dengan allowlist domain. Tetap menyatukan CodeMirror 6, terminal PTY native, LSP & DAP multi-bahasa, klien database 5 engine, klien API .http, Docker & editor .env, notebook Jupyter, browser bawaan, Remote Server v4 (SSH/WSL/Devcontainer), Live Share WebRTC P2P, dan agen AI opsional (Claude Code, Codex, Gemini, Antigravity, Ollama, BYOK, ACP).',
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.6.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
+      tag: 'IDE desktop local-first yang menggantikan enam aplikasi harian.',
+      desc: 'IDE desktop buatanku sendiri — gratis, open source, dan zero telemetry. Di v5.6.0 seluruh agen AI kustom/BYOK dilepas agar fokus menjadi IDE local-first yang bersih dan ringan: memakai ekstensi resmi Open VSX / .vsix (seperti Claude Code dan Codex) lewat Extension Host ter-sandbox dengan dukungan vscode.diff & window.terminals, serta MCP Hub bawaan yang terpisah dan bridge ~/.claude/ide. Dilengkapi pencarian codebase AST + SQLite FTS5 terisolasi, 3-way Git merge & worktree, Remote Server (SSH/WSL/Docker), CRDT Live Share WebRTC P2P, klien database 5 engine, klien API .http, Docker, dan notebook Jupyter dalam 4 layout workbench.',
       points: [
-        'Multi-registry Open VSX & installer .vsix lokal/HTTPS dengan verifikasi SHA-256 serta resolusi dependensi/pack otomatis',
-        'Live MCP Registry, Streamable HTTP & OAuth 2.1 + Unified 4-in-1 Ecosystem Hub (Extensions, MCP, Skills & Agent Plugins)',
-        'Paritas Extension Host VS Code & protokol alexel:// dalam sandbox kapabilitas Node dengan allowlist domain per ekstensi',
-        'Editor CodeMirror 6, terminal PTY native, LSP & DAP multi-bahasa, Git diff side-by-side & agen AI opsional (zero telemetry)',
-        'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, .env editor, notebook, Remote v4 & 8 desain · macOS · Windows · Linux'
+        'Extension Host VS Code ter-sandbox dengan instalasi Open VSX & .vsix langsung (dukungan vscode.diff, window.terminals & ekstensi resmi)',
+        'MCP Hub bawaan yang terpisah (Streamable HTTP & OAuth 2.1) plus bridge ~/.claude/ide tanpa bloat agen AI kustom',
+        'Editor CodeMirror 6, pencarian AST + SQLite FTS5 di worker terisolasi, terminal PTY native, LSP & DAP multi-bahasa',
+        '3-way Git merge & worktree, Remote Server (SSH / WSL / Docker) & kolaborasi CRDT Live Share lewat WebRTC P2P',
+        'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, notebook & 4 layout workbench · macOS · Windows · Linux'
       ],
-      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'MCP', 'WebRTC', 'Vite'],
-      shots: [['proyek/alexel-antartika.webp', 'Tema Antartika'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-kawanan.webp', 'Kawanan agen'], ['proyek/alexel-notebook.webp', 'Notebook']],
+      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'Open VSX', 'MCP'],
+      shots: [['proyek/alexel-v56-workbench.webp', 'Workbench v5.6.0'], ['proyek/alexel-v56-hero.webp', 'Situs & rilis v5.6.0'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-notebook.webp', 'Notebook']],
       links: [['Website & unduh', 'https://alexel-studio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
+    { id: 'katydex', code: 'KTDX', name: 'Katydex', badge: 'CO-FOUNDER · ANDROID', group: 'open', color: '#4ADE9E',
+      tag: 'IDE Android native dengan Alpine Linux bawaan — tulis & jalankan kode langsung dari HP.',
+      desc: 'Sebagai Co-Founder di Katydex, ikut membangun IDE native Android (Kotlin & Jetpack Compose) yang membawa lingkungan Alpine Linux sendiri (proot, tanpa root dan tanpa Termux). Enam bahasa — Python, Node.js, PHP, C, C++, dan Java 17 — langsung siap dijalankan offline hanya dengan sekali tekan Run. Dirancang dengan sistem desain Daun yang tenang di target 120 Hz, 4 tab tetap (Project, Editor, Terminal, Database), LSP nyata, Live Web Preview, klien SQLite bawaan, serta integrasi GitHub dengan pemindai rahasia.',
+      points: [
+        'Built-in Alpine Linux via proot tanpa root — 6 bahasa siap jalan offline (Python, Node.js, PHP, C, C++, Java 17)',
+        'Sistem desain Daun (Light, Dark & High-Contrast OLED) dengan budget 120 Hz dan 4 tab tetap',
+        'Editor sora-editor + TextMate + LSP nyata, Split View (Editor + Terminal), serta Live HTML/CSS/PHP Preview',
+        'Terminal Linux interaktif, klien database SQLite bawaan, GitHub Connector + Secret Scanner, dan dukungan MCP'
+      ],
+      stack: ['Kotlin', 'Jetpack Compose', 'Alpine Linux (proot)', 'LSP', 'SQLite', 'Android'],
+      shots: [['proyek/katydex-showcase.webp', 'Project, Editor & Terminal'], ['proyek/katydex-editor.webp', 'Editor & Terminal'], ['proyek/katydex-database.webp', 'SQLite & Project'], ['proyek/katydex-web.webp', 'Website Katydex']],
+      links: [['Website', 'https://katydex.my.id/'], ['GitHub Releases', 'https://github.com/fraghieh/katydex']] },
     { id: 'onesig', code: 'ONE', name: 'oneSIG', badge: '11 PERAN', group: 'sig', color: '#e0465f',
       tag: 'Buku induk sekolah — pusat Ekosistem SIG.',
       desc: 'Aplikasi utama SMK SIG. Jadwal, absensi, nilai rapor, pengumuman, kalender, sampai dompet digital dan koperasi dengan kasir scan QR. Akun dibuat sekali di sini, lalu dipakai juga di SIGChat dan SIGlearning. Tiap peran (siswa, guru, wali kelas, kasir, BK, kepala sekolah, dan lainnya) cuma melihat yang memang tugasnya, dan perubahan penting masuk log audit.',
