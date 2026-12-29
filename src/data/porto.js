@@ -7,7 +7,7 @@ export const PORTO = {
   tagline: 'Siswa RPL yang belajar bikin web sekaligus baca laporan keuangan',
   photo: 'profil.jpg',
   about: [
-    'Halo, aku Alex — sekarang kelas XII RPL di SMK SIG. Ketertarikanku ke dunia finance sebenarnya udah mulai sejak SMP, pengen paham cara mengelola keuangan sendiri biar ke depannya nggak asal-asalan urus uang.',
+    'Halo, aku Ahmad Zulfikri Alexander Disyin (biasa dipanggil Alex) — programmer muda kelas XII RPL di SMK Semen Gresik (SMK SIG). Ketertarikanku ke dunia finance sebenarnya udah mulai sejak SMP, pengen paham cara mengelola keuangan sendiri biar ke depannya nggak asal-asalan urus uang.',
     'Pas awal masuk SMK ambil jurusan RPL, jujur aja ngga seberapa niat. Tapi semakin berjalannya waktu, aku mulai kenalan lebih jauh sama dunia coding dan software engineering — sampai akhirnya bikin Alexel Studio (IDE desktop open source) dan sekarang dipercaya jadi Co-Founder Katydex (IDE native Android dengan Alpine Linux bawaan).',
     'Dua minat ini kelihatannya beda arah, tapi buatku nyambung: keduanya soal membaca pola dan menyusun sesuatu yang rapi dari data.'
   ],
@@ -41,7 +41,7 @@ export const PORTO = {
       ],
       stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'Open VSX', 'MCP'],
       shots: [['proyek/alexel-v56-workbench.webp', 'Workbench v5.6.0'], ['proyek/alexel-v56-hero.webp', 'Situs & rilis v5.6.0'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-notebook.webp', 'Notebook']],
-      links: [['Website & unduh', 'https://alexel-studio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
+      links: [['Website & unduh', 'https://alexelstudio.my.id/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
     { id: 'katydex', code: 'KTDX', name: 'Katydex', badge: 'CO-FOUNDER · ANDROID', group: 'open', color: '#4ADE9E',
       tag: 'IDE Android native dengan Alpine Linux bawaan — tulis & jalankan kode langsung dari HP.',
       desc: 'Sebagai Co-Founder di Katydex, ikut membangun IDE native Android (Kotlin & Jetpack Compose) yang membawa lingkungan Alpine Linux sendiri (proot, tanpa root dan tanpa Termux). Enam bahasa — Python, Node.js, PHP, C, C++, dan Java 17 — langsung siap dijalankan offline hanya dengan sekali tekan Run. Dirancang dengan sistem desain Daun yang tenang di target 120 Hz, 4 tab tetap (Project, Editor, Terminal, Database), LSP nyata, Live Web Preview, klien SQLite bawaan, serta integrasi GitHub dengan pemindai rahasia.',

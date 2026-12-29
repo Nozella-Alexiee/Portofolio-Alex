@@ -1,7 +1,7 @@
 /* Terjemahan Inggris isi situs (diambil dari situs lama Alex). */
 export const EN = {
     about:[
-      "Hi, I'm Alex — currently a 12th-grade Software Engineering student at SIG Vocational School. My interest in finance started back in middle school, wanting to understand how to manage money so I wouldn't just spend it carelessly later in life.",
+      "Hi, I'm Ahmad Zulfikri Alexander Disyin (Alex) — a young programmer and 12th-grade Software Engineering student at SMK Semen Gresik (SIG Vocational School). My interest in finance started back in middle school, wanting to understand how to manage money so I wouldn't just spend it carelessly later in life.",
       'When I entered vocational school I chose software engineering, honestly without much enthusiasm. But over time I got to know coding and software engineering more deeply — eventually building Alexel Studio (an open-source desktop IDE) and joining as Co-Founder of Katydex (a native Android IDE with built-in Alpine Linux).',
       'These two interests might seem unrelated, but to me they connect: both are about recognizing patterns and building something neat out of data.'],
     journey:[['Middle School','Started being curious about financial management & capital markets.'],['Early Vocational',"Chose Software Engineering major, but honestly wasn't that motivated yet."],['Over time','Got to know and fell in love with coding / software engineering.'],['18 May 2026','Attended Capital Market School by Indonesia Stock Exchange, Surabaya.'],['Now','12th Grade Software Engineering student — building Alexel Studio (now v5.6.0), Co-Founder of Katydex, and shipping real-world web apps.']],
