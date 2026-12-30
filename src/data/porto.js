@@ -16,7 +16,7 @@ export const PORTO = {
     { t: 'Awal SMK', d: 'Ambil jurusan RPL, tapi jujur belum seberapa niat.' },
     { t: 'Berjalan waktu', d: 'Mulai kenalan & jatuh cinta sama dunia coding / software engineering.' },
     { t: '18 Mei 2026', d: 'Ikut Sekolah Pasar Modal dari PT Bursa Efek Indonesia, Surabaya.' },
-    { t: 'Sekarang', d: 'Kelas XII RPL — mengembangkan Alexel Studio (kini v5.6.0), menjadi Co-Founder Katydex, dan membangun berbagai aplikasi web nyata.' }
+    { t: 'Sekarang', d: 'Kelas XII RPL — mengembangkan Alexel Studio (kini v5.7.0), menjadi Co-Founder Katydex, dan membangun berbagai aplikasi web nyata.' }
   ],
   skills: {
     web: ['HTML & CSS', 'JavaScript', 'PHP & MySQL', 'Laravel'],
@@ -29,19 +29,19 @@ export const PORTO = {
     ['Backend Stack', 'Apache, PHP, MariaDB, Laravel, Node.js, Express, PostgreSQL, Docker']
   ],
   projects: [
-    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.6.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
+    { id: 'alexel', code: 'ALXL', name: 'Alexel Studio', badge: 'v5.7.0 · OPEN SOURCE', group: 'open', color: '#4aa8ff',
       tag: 'IDE desktop local-first yang menggantikan enam aplikasi harian.',
-      desc: 'IDE desktop buatanku sendiri — gratis, open source, dan zero telemetry. Di v5.6.0 seluruh agen AI kustom/BYOK dilepas agar fokus menjadi IDE local-first yang bersih dan ringan: memakai ekstensi resmi Open VSX / .vsix (seperti Claude Code dan Codex) lewat Extension Host ter-sandbox dengan dukungan vscode.diff & window.terminals, serta MCP Hub bawaan yang terpisah dan bridge ~/.claude/ide. Dilengkapi pencarian codebase AST + SQLite FTS5 terisolasi, 3-way Git merge & worktree, Remote Server (SSH/WSL/Docker), CRDT Live Share WebRTC P2P, klien database 5 engine, klien API .http, Docker, dan notebook Jupyter dalam 4 layout workbench.',
+      desc: 'IDE desktop buatanku sendiri — gratis, open source, dan zero telemetry. Di v5.7.0 mesin editor bermigrasi penuh ke Monaco Editor 0.58.0 & Electron 45.8.2 (nol sisa CodeMirror 6) dengan tampilan Dark Modern (editor #151a1b / chrome #202425 / ikon Seti MIT), 7 gramar TextMate MIT bawaan, navigasi Back/Forward, accordion Explorer (Open Editors, Outline, Timeline), Status Bar lengkap, plus DOMPurify 3.5.2. Tetap fokus local-first: ekstensi resmi Open VSX / .vsix lewat Extension Host ter-sandbox, MCP Hub bawaan terpisah, pencarian AST + SQLite FTS5, 3-way Git merge & worktree, Remote Server (SSH/WSL/Docker), Live Share WebRTC P2P, klien DB 5 engine, API .http, Docker, dan notebook Jupyter.',
       points: [
-        'Extension Host VS Code ter-sandbox dengan instalasi Open VSX & .vsix langsung (dukungan vscode.diff, window.terminals & ekstensi resmi)',
-        'MCP Hub bawaan yang terpisah (Streamable HTTP & OAuth 2.1) plus bridge ~/.claude/ide tanpa bloat agen AI kustom',
-        'Editor CodeMirror 6, pencarian AST + SQLite FTS5 di worker terisolasi, terminal PTY native, LSP & DAP multi-bahasa',
+        'Monaco Editor 0.58.0 + Electron 45.8.2 dengan gramar TextMate MIT bawaan, ikon Seti MIT, tampilan Dark Modern & nol sisa CodeMirror 6',
+        'Extension Host VS Code ter-sandbox dengan instalasi Open VSX & .vsix langsung, plus MCP Hub terpisah & bridge ~/.claude/ide',
+        'Explorer lengkap (Open Editors, Outline, Timeline), navigasi Back/Forward, pencarian AST + SQLite FTS5, terminal PTY native, LSP & DAP multi-bahasa',
         '3-way Git merge & worktree, Remote Server (SSH / WSL / Docker) & kolaborasi CRDT Live Share lewat WebRTC P2P',
         'Database 5 engine (PostgreSQL, MySQL, SQLite, MongoDB, Redis), klien .http, Docker, notebook & 4 layout workbench · macOS · Windows · Linux'
       ],
-      stack: ['Electron', 'React 19', 'TypeScript', 'CodeMirror 6', 'SQLite FTS5', 'Open VSX', 'MCP'],
-      shots: [['proyek/alexel-v56-workbench.webp', 'Workbench v5.6.0'], ['proyek/alexel-v56-hero.webp', 'Situs & rilis v5.6.0'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-notebook.webp', 'Notebook']],
-      links: [['Website & unduh', 'https://alexel-studio.netlify.app/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
+      stack: ['Electron 45', 'React 19', 'TypeScript', 'Monaco 0.58', 'SQLite FTS5', 'Open VSX', 'MCP'],
+      shots: [['proyek/alexel-v56-workbench.webp', 'Workbench v5.7.0'], ['proyek/alexel-v56-hero.webp', 'Situs & rilis v5.7.0'], ['proyek/alexel-database.webp', 'Klien database'], ['proyek/alexel-api.webp', 'Klien API'], ['proyek/alexel-notebook.webp', 'Notebook']],
+      links: [['Website & unduh', 'https://alexelstudio.my.id/'], ['GitHub', 'https://github.com/Nozella-Alexiee/alexel-studio']] },
     { id: 'katydex', code: 'KTDX', name: 'Katydex', badge: 'CO-FOUNDER · ANDROID', group: 'open', color: '#4ADE9E',
       tag: 'IDE Android native dengan Alpine Linux bawaan — tulis & jalankan kode langsung dari HP.',
       desc: 'Sebagai Co-Founder di Katydex, ikut membangun IDE native Android (Kotlin & Jetpack Compose) yang membawa lingkungan Alpine Linux sendiri (proot, tanpa root dan tanpa Termux). Enam bahasa — Python, Node.js, PHP, C, C++, dan Java 17 — langsung siap dijalankan offline hanya dengan sekali tekan Run. Dirancang dengan sistem desain Daun yang tenang di target 120 Hz, 4 tab tetap (Project, Editor, Terminal, Database), LSP nyata, Live Web Preview, klien SQLite bawaan, serta integrasi GitHub dengan pemindai rahasia.',
